@@ -1,7 +1,7 @@
-﻿{
-    "version":  "1.8.47",
-    "releaseDateUtc":  "2026-12-29T00:00:00.0000000Z",
-    "installerUrl":  "https://github.com/hugouchoasborges/quick-focus-releases/releases/download/v1.8.47/QuickFocus-Setup.exe",
-    "installerSha256":  "C34211928CD7E0655260449E3F79F61037B895CE680F7E4A471EF043222E15AE",
-    "releaseNotesUrl":  "https://github.com/hugouchoasborges/quick-focus-releases/releases/tag/v1.8.47"
+{
+  "version": "1.8.47",
+  "releaseDateUtc": "2026-12-29T00:00:00.0000000Z",
+  "installerUrl": "https://github.com/hugouchoasborges/quick-focus-releases/releases/download/v1.8.47/QuickFocus-Setup.exe",
+  "installerSha256": "C34211928CD7E0655260449E3F79F61037B895CE680F7E4A471EF043222E15AE",
+  "releaseNotesUrl": "https://github.com/hugouchoasborges/quick-focus-releases/releases/tag/v1.8.47"
 }
